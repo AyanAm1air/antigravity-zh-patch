@@ -1,0 +1,8 @@
+# 确保跨平台克隆或下载 ZIP 时 Windows 批处理始终保持 CRLF 换行符，防止 cmd.exe 中文截断报错
+*.bat text eol=crlf
+
+# 源码与词库统一使用 UTF-8 LF
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
