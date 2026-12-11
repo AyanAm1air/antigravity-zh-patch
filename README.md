@@ -2,9 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![Antigravity](https://img.shields.io/badge/Antigravity-v2.38.0%2B-orange.svg)](#)
+[![Antigravity](https://img.shields.io/badge/Antigravity-v2.39.0%2B-orange.svg)](#)
 
-专为 **Google Antigravity 2.0 桌面客户端**（已适配 `v2.38.0+`，向下兼容 `v2.36.x ~ v2.37.x`）打造的开源简体中文本地化补丁。
+专为 **Google Antigravity 2.0 桌面客户端**（已适配最新 `v2.39.0+`，向下兼容 `v2.36.x ~ v2.38.x`）打造的开源简体中文本地化补丁。
 
 本项目采用 **100% 纯文本明文源码架构**（仅使用 Python 官方内置标准库 + 纯 JavaScript + JSON 词典），**无需下载任何第三方 `.exe`/`.dll` 或他人预打包的 `app.asar`，无需 `pip install` / `npm install` 任何第三方依赖**，肉眼可直接完整审计全部代码，彻底杜绝供应链投毒、木马病毒与封号风险。
 
@@ -13,7 +13,7 @@
 ## 核心特性
 
 - **100% 纯源码、零外部二进制、零网络请求**：所有文件均为明文源码，不触碰 `Antigravity.exe` 与 `language_server.exe` 官方数字签名，不劫持或修改任何 API / RPC / WebSocket 请求与遥测数据。
-- **2,256+ 条深度精校词库（`v2.2.0`）**：全面覆盖顶栏原生菜单、右键菜单、托盘菜单、设置面板、Agent 对话区、斜杠命令（`/plan`、`/boost`、`/swarm` 等说明）、16 个内置技能（Skills）卡片及插件市场（Marketplace）货架。
+- **2,738+ 条深度精校词库（`v2.3.0`）**：全面覆盖顶栏原生菜单、右键菜单、托盘菜单、设置面板、Agent 对话区、电脑操控（Computer Use）、话题线程与延后提醒、网络密钥代理、语音听写、斜杠命令说明、16 个内置技能（Skills）卡片及插件市场（Marketplace）货架。
 - **科学保留必要专业英文**：完整保留斜杠命令触发词、`@` 引用词、模型名称、快捷键与通用技术缩写（`Git`、`MCP`、`SSH`、`WSL`、`PR`、`Token`、`Worktree`）；核心概念采用 `技能 (Skills)`、`规则 (Rules)`、`产物 (Artifacts)`、`集群协作 (Swarm)` 等中英对照呈现。
 - **代码与终端 100% 物理隔离 & React 零污染**：运行于 Electron Preload 隔离上下文，仅原位替换纯文本节点及 `placeholder`/`title` 提示，**绝不增删任何 DOM 元素、不修改 `value`/`id`/`aria-label`**，自动跳过代码块（`<pre>`、`<code>`、`.monaco-editor`）、终端（`.xterm`）与公式（`.katex`）。
 - **`Alt + Shift + Z` 毫秒级无刷新中英热切换**：运行中随时一键在「简体中文」与「English 原版」之间 0.05 秒动态切换，方便对照英文文档查设置。
@@ -80,7 +80,7 @@ antigravity-zh-patch/
 ├── 查看补丁状态与安全自检.bat    # [Windows] 查看客户端版本、安装状态与词库统计
 ├── patcher.py                   # 纯 Python 标准库零依赖 ASAR 解包/注入/SHA-256 校验重打包引擎
 ├── locales/
-│   └── zh-CN.json               # 核心简体中文深度词典（v2.2.0：菜单 55 + 精确 2,121 + 正则 80）
+│   └── zh-CN.json               # 核心简体中文深度词典（v2.3.0：菜单 63 + 精确 2,573 + 正则 102）
 ├── inject/
 │   ├── main-i18n.js             # Electron 主进程菜单栏、托盘、右键菜单与原生弹窗本地化模块
 │   └── preload-i18n.js          # 渲染进程零污染 DOM 实时翻译与 Alt+Shift+Z 热切换模块
