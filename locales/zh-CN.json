@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "name": "Google Antigravity 简体中文深度汉化词典 (v2.3 适配 v2.39.0+ 安全防封版)",
-    "targetVersion": "2.39.0+",
+    "name": "Google Antigravity 简体中文深度汉化词典 (v2.4 适配 v2.40.0+ 安全防封版)",
+    "targetVersion": "2.40.0+",
     "shortcutToggle": "Alt+Shift+Z",
     "description": "纯文本 JSON 词库，可随时用文本编辑器自定义修改，运行“一键汉化.bat”即可生效。",
-    "version": "2.3.0"
+    "version": "2.4.0"
   },
   "menu": {
     "File": "文件(&F)",
@@ -2069,7 +2069,7 @@
     "Copy Chrome remote debugging link": "复制 Chrome 远程调试地址",
     "Copied Chrome remote debugging link": "已复制 Chrome 远程调试地址",
     "Signed in in Chrome": "已在 Chrome 中登录",
-    "Signed in here · Available in Chrome": "已在本地登录 · Chrome 中亦可用",
+    "Signed in here · Available in Chrome": "已在此处登录 · 可在 Chrome 中使用",
     "Approved Sites": "已批准网站",
     "Site Access": "网站访问权限",
     "Add site": "添加网站",
@@ -2644,7 +2644,107 @@
     "Failed to open folder picker.": "打开文件夹选择器失败。",
     "Failed to save configuration": "保存配置失败",
     "Failed to start sign-in": "启动登录流程失败",
-    "Failed to load video": "视频加载失败"
+    "Failed to load video": "视频加载失败",
+    "Interactive guide to design, create, verify, and troubleshoot scheduled background automations. Use this skill when the user wants to create an automated or recurring scheduled task (e.g. \"summarize my emails every morning\", \"every Monday send me a to-do list\") or diagnose why an existing scheduled automation missed or failed to deliver. Also triggered by the /automation slash command.": "定时后台自动化任务的交互式设计、创建、验证与故障排查向导。适用于创建定时或周期性自动任务（如“每天早上汇总邮件”、“每周一发送待办清单”），或排查已有定时任务漏触发、投递失败的原因（亦可通过 /automation 触发）。",
+    "Local Chrome": "本地 Chrome 浏览器",
+    "Workspace Browser": "工作区内置浏览器",
+    "Your Chrome tabs": "您的 Chrome 标签页",
+    "Shared control": "人机协同控制",
+    "Watch live": "实时观看操作",
+    "No active browser session": "当前无活动的浏览器会话",
+    "Browser is working": "浏览器智能体正在操作",
+    "Browser is disabled by administrator": "管理员已禁用浏览器功能",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "直接打开并协同控制您本机 Chrome 中的标签页（保留已有登录态、安全密钥并支持分屏视图）。",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "在与智能体共享的隔离浏览器标签页中打开任意 Web 应用或本地开发服务器。",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "在上方输入网址即可在此打开标签页，也可挂载当前窗口已打开的标签页，或使用分屏视图并排显示。",
+    "Mute Tab": "静音标签页",
+    "Mute tab": "静音标签页",
+    "Unmute Tab": "取消静音标签页",
+    "Unmute tab": "取消静音标签页",
+    "This page wants to connect to a USB device": "此页面请求连接 USB 设备",
+    "This page wants to connect to a HID device": "此页面请求连接 HID 人机接口设备",
+    "This page wants to connect to a serial port": "此页面请求连接串口 (Serial Port) 设备",
+    "An embedded page on this page wants to connect to a USB device": "此页面内嵌的子页面请求连接 USB 设备",
+    "An embedded page on this page wants to connect to a HID device": "此页面内嵌的子页面请求连接 HID 设备",
+    "An embedded page on this page wants to connect to a serial port": "此页面内嵌的子页面请求连接串口设备",
+    "Check if there is a typo in the address, or open the page in your external browser.": "请检查网址是否有拼写错误，或尝试在外部系统浏览器中打开该页面。",
+    "Conversations (Archived)": "已归档会话",
+    "Projects (Archived)": "已归档项目",
+    "Workspaces (Archived)": "已归档工作区",
+    "Project archived": "项目已归档",
+    "Workspace archived": "工作区已归档",
+    "Failed to archive project": "归档项目失败",
+    "Failed to archive workspace": "归档工作区失败",
+    "Accept an invitation to add the project to your sidebar.": "接受项目邀请即可将该共享项目添加至侧边栏。",
+    "Close project invitations popover": "关闭项目邀请浮窗",
+    "Shared team agent": "共享团队智能体",
+    "Remove this conversation from its project?": "确定要将此会话从所属项目中移出吗？",
+    "Remove this conversation from its workspace?": "确定要将此会话从所属工作区中移出吗？",
+    "Opens the New Conversation screen for this project": "打开此项目的新建对话界面",
+    "Opens the New Conversation screen for this workspace": "打开此工作区的新建对话界面",
+    "Manage project settings.": "管理项目设置。",
+    "Manage project agent settings and permissions.": "管理项目的智能体设置与权限。",
+    "Manage workspace settings.": "管理工作区设置。",
+    "Manage workspace agent settings and permissions.": "管理工作区的智能体设置与权限。",
+    "ABFS Workspace (Beta)": "ABFS 工作区 (Beta)",
+    "Create ABFS Workspace (Beta)": "创建 ABFS 工作区 (Beta)",
+    "Select ABFS Workspace (Beta)": "选择 ABFS 工作区 (Beta)",
+    "Create CitC Workspace": "创建 CitC 工作区",
+    "Select CitC Workspace": "选择 CitC 工作区",
+    "Work in a CitC workspace.": "在 CitC 工作区中开展工作。",
+    "Code search is only available for local workspaces.": "代码搜索功能目前仅支持本地工作区。",
+    "Hosted remote agents are disabled by your organization administrator.": "您所在组织的管理员已禁用云端托管远程智能体。",
+    "Hosted remote agents are temporarily unavailable because your organization policy could not be verified. Please try again.": "由于暂时无法核验您所在组织的安全策略，云端托管远程智能体暂不可用，请稍后重试。",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "您的组织策略当前未启用任何可用模型，请联系组织管理员开放模型权限。",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "您所在的组织已禁用第三方插件（客户端内置插件仍保持可用）。",
+    "This service is disabled by your organization administrator.": "您所在组织的管理员已禁用此项服务。",
+    "Unable to verify organization policy": "无法核验组织策略",
+    "Signed in to Gemini Enterprise": "已登录 Gemini Enterprise 企业版",
+    "Signed in with Google": "已通过 Google 账号登录",
+    "Too many environments created recently": "近期创建的运行环境过多，请稍后再试",
+    "The environment is not running": "当前运行环境未启动",
+    "Environment paused. Click to resume it and load the image.": "运行环境已暂停，点击即可恢复环境并加载图片。",
+    "Environment paused. Click to resume it and load the video.": "运行环境已暂停，点击即可恢复环境并加载视频。",
+    "Added customizations are available on your next message": "新增的自定义扩展将在您发送下一条消息时立即生效",
+    "Added plugins are available on your next message and sync across your desktop and remote sessions.": "新添加的插件将在下一条消息中生效，并自动在桌面端与远程会话间同步。",
+    "Added plugins are available in new conversations and sync across your desktop and remote sessions.": "新添加的插件将在新建会话中生效，并自动在桌面端与远程会话间同步。",
+    "Available on your next message": "下一条消息起生效",
+    "Available in new conversations": "在新建会话中可用",
+    "Available in a moment": "即将就绪",
+    "Collapse Plugins": "收起插件列表",
+    "Expand Plugins": "展开插件列表",
+    "Could not load plugin panels": "无法加载插件侧边面板",
+    "Failed to load MCP servers:": "加载 MCP 服务器失败：",
+    "Remote skill storage limit reached.": "已达到云端远程技能存储空间上限。",
+    "Ask a side question": "发起支线提问 (/btw)",
+    "Side question message": "支线提问消息",
+    "Edit side question title:": "编辑支线提问标题：",
+    "Image and media attachments are not supported with /btw in remote conversations": "远程会话中的支线提问 (/btw) 暂不支持携带图片或媒体附件",
+    "Conversation Link": "会话分享链接",
+    "Link copied": "链接已复制",
+    "Resolve / Return to Inbox": "标记已解决 / 移回收件箱",
+    "Failed to reorder queued messages": "调整排队消息顺序失败",
+    "Message subagent": "向子智能体发送消息",
+    "Open the Swarm UI": "打开集群协作面板 (Swarm UI)",
+    "About thinking effort": "关于思考深度 (Thinking effort)",
+    "Choose model": "选择模型",
+    "Out of quota": "额度已用尽",
+    "Banked resets vault": "储备额度重置库",
+    "We couldn't load your available plans. Please try again.": "无法加载您的可用订阅方案，请重试。",
+    "Daily voice dictation limit reached. Try again later.": "今日语音听写额度已达上限，请稍后再试。",
+    "Host microphone capture failed": "宿主机麦克风音频采集失败",
+    "Audio transcription connection timed out before session was ready": "语音转写连接在会话就绪前超时",
+    "Compacted since the last response; counts update after the next one.": "上次回复后已执行上下文压缩 (/compact)；Token 统计将在下一轮回复后刷新。",
+    "Scroll to Top": "回到顶部",
+    "Scrolling up": "正在向上滚动",
+    "Scrolling left": "正在向左滚动",
+    "Scrolling right": "正在向右滚动",
+    "Pressing Space": "正在按下空格键",
+    "You can close this tab and return to your IDE.": "认证已完成，您可以关闭此浏览器标签页并返回客户端。",
+    "Couldn't fetch the link's title.": "无法获取该链接的网页标题。",
+    "Couldn't load link title": "加载链接标题失败",
+    "Timed out fetching the link's title.": "获取链接标题超时。",
+    "You don't have access to this link, so its title couldn't be added.": "您无权访问该链接，因此无法自动带入其标题。"
   },
   "regex": [
     [
@@ -3155,6 +3255,56 @@
     [
       "^Branch, current:\\s*(.+)$",
       "分支（当前：\\1）",
+      ""
+    ],
+    [
+      "^Resets in (.+)$",
+      "将在 \\1 后重置",
+      "i"
+    ],
+    [
+      "^Out of quota \\u00b7 resets in (.+)$",
+      "额度已用尽 · 将在 \\1 后重置",
+      "i"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "回退至 \\1 之前",
+      "i"
+    ],
+    [
+      "^Where the agent runs, current:\\s*(.+)$",
+      "智能体运行环境（当前：\\1）",
+      ""
+    ],
+    [
+      "^Agent permissions preset selector, current:\\s*(.+)$",
+      "智能体权限预设（当前：\\1）",
+      ""
+    ],
+    [
+      "^Choose model for (.+)$",
+      "为 \\1 选择模型",
+      ""
+    ],
+    [
+      "^Back to modes, choose model for (.+)$",
+      "返回模式列表，为 \\1 选择模型",
+      ""
+    ],
+    [
+      "^Detached at (.+)$",
+      "分离于 \\1",
+      ""
+    ],
+    [
+      "^Checked out in (.+)$",
+      "已检出于 \\1",
+      ""
+    ],
+    [
+      "^All changes since (.+)$",
+      "自 \\1 以来的全部更改",
       ""
     ]
   ]
